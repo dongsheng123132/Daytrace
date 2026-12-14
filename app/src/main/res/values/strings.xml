@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Daytrace</string>
+    <string name="app_tagline">Your Personal Context &amp; AI Secretary</string>
+
+    <!-- Navigation -->
+    <string name="nav_capture">Capture</string>
+    <string name="nav_timeline">Life Stream</string>
+    <string name="nav_secretary">AI Secretary</string>
+    <string name="nav_hub">Context Hub</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_recorder_name">Daytrace Ambient Capture</string>
+    <string name="notif_channel_recorder_desc">Keeps Daytrace voice context capture active with a visible status notification</string>
+    <string name="notif_recording_title">Daytrace is capturing context</string>
+    <string name="notif_recording_rolling">Highlight Buffer · Last %1$d min rolling</string>
+    <string name="notif_recording_allday">All-Day Memory · Auto-slicing to device</string>
+    <string name="notif_interrupted_title">Daytrace paused (Call / Audio active)</string>
+    <string name="notif_interrupted_desc">Will auto-resume after the call and mark the gap on your timeline</string>
+    <string name="notif_action_pin">Pin Moment</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <!-- Permissions -->
+    <string name="perm_mic_title">Microphone Access Required</string>
+    <string name="perm_mic_desc">Daytrace records voice context locally on your device so your AI Secretary can summarize conversations, people met, and action items.</string>
+    <string name="perm_grant_button">Enable Voice Capture</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_record_toggle">Start or stop ambient voice capture</string>
+    <string name="cd_pin_moment">Pin and highlight this moment</string>
+    <string name="cd_play_pause">Play or pause audio</string>
+    <string name="cd_import_call">Import Samsung or Android call recordings</string>
+    <string name="cd_share_moment">Export audio and context summary</string>
+    <string name="cd_ai_hero">Daytrace AI Secretary visual banner</string>
+    <string name="cd_timeline_empty">Empty life stream illustration</string>
+</resources>

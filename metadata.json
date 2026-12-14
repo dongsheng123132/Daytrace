@@ -1,0 +1,6 @@
+{
+  "name": "Daytrace",
+  "description": "Personal AI Life-Context Secretary: continuous voice & call capture, GPS place trails, daily sleep/step rhythms, and Gemini AI daily briefings & advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

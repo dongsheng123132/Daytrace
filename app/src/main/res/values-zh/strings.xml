@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Daytrace 迹记</string>
+    <string name="app_tagline">个人上下文与 AI 私人秘书</string>
+
+    <!-- Navigation -->
+    <string name="nav_capture">采集</string>
+    <string name="nav_timeline">轨迹流</string>
+    <string name="nav_secretary">AI 秘书</string>
+    <string name="nav_hub">中枢</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_recorder_name">Daytrace 环境上下文采集</string>
+    <string name="notif_channel_recorder_desc">保持语音与 GPS 轨迹前台服务运行，并支持 VAD 静音零写入省电</string>
+    <string name="notif_recording_title">Daytrace 正在记录生活上下文</string>
+    <string name="notif_recording_rolling">高亮缓冲模式 · 仅保留最近 %1$d 分钟</string>
+    <string name="notif_recording_allday">全天记忆模式 · 自动分片落盘中</string>
+    <string name="notif_interrupted_title">Daytrace 已暂停（通话/音频占用）</string>
+    <string name="notif_interrupted_desc">将在通话结束后自动续录，并在轨迹流中透明标注缺口</string>
+    <string name="notif_action_pin">标记此刻</string>
+    <string name="notif_action_stop">停止</string>
+
+    <!-- Permissions -->
+    <string name="perm_mic_title">需要麦克风与定位权限</string>
+    <string name="perm_mic_desc">Daytrace 在本机私有存储中采集语音对话与 GPS 地点轨迹，方便 AI 秘书帮你梳理见了谁、去了哪与每日复盘建议。</string>
+    <string name="perm_grant_button">开启上下文采集</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_record_toggle">开始或停止环境语音采集</string>
+    <string name="cd_pin_moment">标记并永久收藏这一时刻</string>
+    <string name="cd_play_pause">播放或暂停音频</string>
+    <string name="cd_import_call">导入三星或系统通话录音</string>
+    <string name="cd_share_moment">导出音频与上下文摘要</string>
+    <string name="cd_ai_hero">Daytrace AI 秘书视觉横幅</string>
+    <string name="cd_timeline_empty">生活轨迹流空状态插图</string>
+</resources>
